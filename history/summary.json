@@ -47,9 +47,9 @@
     "url": "$SECRET_SITE_1",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "poscg",
-    "status": "up",
+    "status": "down",
     "uptime": "99.50%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.72%",
@@ -69,7 +69,8 @@
       "2026-10-19": 1176,
       "2026-10-18": 626,
       "2026-10-31": 3,
-      "2026-10-30": 201
+      "2026-10-30": 201,
+      "2026-12-31": 0
     }
   },
   {
